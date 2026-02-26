@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #1e1e2f, #2c2c3e);
+    color: #f1f1f1;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.panel {
+    flex: 1;
+    padding: 25px;
+}
+
+.izquierda {
+    background: #25253a;
+    border-right: 2px solid #3a3a55;
+}
+
+.derecha {
+    background: #2f2f47;
+}
+
+h2, h3 {
+    text-align: center;
+    color: #ffffff;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 6px;
+    background: #3a3a55;
+    color: white;
+}
+
+input::placeholder {
+    color: #bbbbbb;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 6px;
+    background: #6c63ff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #857cff;
+    transform: scale(1.03);
+}
+
+.lista {
+    background: #3a3a55;
+    padding: 10px;
+    min-height: 80px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.pedido {
+    padding: 6px;
+    border-bottom: 1px solid #555;
+}
+
+.estado {
+    font-weight: bold;
+    color: #4cd964;
+}

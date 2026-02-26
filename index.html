@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Pedidos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- CLIENTE -->
+    <div class="panel izquierda">
+        <h2> Hacer Pedido</h2>
+        
+        <input type="text" id="cliente" placeholder="Nombre del cliente">
+        
+        <select id="producto">
+            <option value="Hamburguesa">Hamburguesa</option>
+            <option value="Pizza">Pizza</option>
+            <option value="Perro Caliente">Perro Caliente</option>
+            <option value="Salchipapa">Salchipapa</option>
+        </select>
+        
+        <button id="btnAgregar">Hacer Pedido</button>
+    </div>
+
+    <!-- COCINA -->
+    <div class="panel derecha">
+        <h2> Cocina</h2>
+
+        <h3>En preparación</h3>
+        <div class="lista" id="preparacion"></div>
+
+        <button id="btnPreparar">Preparar siguiente</button>
+        <button id="btnEntregar">Marcar como entregado</button>
+
+        <h3>Cola de pedidos</h3>
+        <div class="lista" id="cola"></div>
+
+        <h3>Pedidos entregados</h3>
+        <div class="lista" id="entregados"></div>
+    </div>
+
+</div>
+
+<!-- IMPORTANTE: defer evita errores -->
+<script src="app.js" defer></script>
+
+</body>
+</html>
